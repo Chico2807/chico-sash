@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="championRibbonTitle">
+  <title id="championRibbonTitle">Champion ribbon sash illustration</title>
+  <rect width="360" height="240" rx="24" fill="#eff6ff" />
+  <defs>
+    <linearGradient id="gribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <path d="M88 186C120 118 180 84 252 106C324 128 330 100 312 68C294 36 246 24 194 46C142 68 118 122 104 162Z" fill="url(#gribbon)" stroke="#1d4ed8" stroke-width="12" />
+  <path d="M198 46C210 60 230 68 250 78" stroke="#fff" stroke-width="10" stroke-linecap="round" />
+  <path d="M130 164L100 212" stroke="#1d4ed8" stroke-width="18" stroke-linecap="round" />
+  <path d="M176 174L212 224" stroke="#1d4ed8" stroke-width="18" stroke-linecap="round" />
+</svg>

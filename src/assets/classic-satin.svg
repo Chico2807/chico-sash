@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="classicSatinTitle">
+  <title id="classicSatinTitle">Classic satin sash illustration</title>
+  <defs>
+    <linearGradient id="gsatin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9d5e5" />
+      <stop offset="100%" stop-color="#f473b0" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="24" fill="#fff0f6" />
+  <path d="M80 180C100 120 180 100 240 140C300 180 310 160 310 120C310 80 250 70 200 90C150 110 130 150 120 180Z" fill="url(#gsatin)" stroke="#d6336c" stroke-width="12" />
+  <path d="M140 74C156 62 200 52 234 76" stroke="#fff" stroke-width="14" stroke-linecap="round" />
+  <path d="M96 142C128 120 188 112 226 132" stroke="#fff" stroke-width="10" stroke-linecap="round" />
+</svg>

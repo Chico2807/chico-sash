@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="glitterCharmTitle">
+  <title id="glitterCharmTitle">Glitter charm sash illustration</title>
+  <defs>
+    <linearGradient id="gcharm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fee2b3" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="24" fill="#fff7ed" />
+  <path d="M72 180C102 110 172 94 238 122C304 150 316 136 304 98C292 60 250 48 214 72C178 96 130 120 104 180Z" fill="url(#gcharm)" stroke="#f97316" stroke-width="12" />
+  <circle cx="190" cy="80" r="10" fill="#fff" opacity="0.9" />
+  <circle cx="222" cy="112" r="8" fill="#fff" opacity="0.85" />
+  <path d="M92 148L112 132M78 120L96 112M118 178L136 168" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+</svg>
